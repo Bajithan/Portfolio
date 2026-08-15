@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bajithan Sivathasan | IoT & Embedded Systems Engineer Portfolio</title>
+
+    <!-- Meta tags for SEO -->
+    <meta name="description"
+        content="Portfolio of Bajithan Sivathasan, an Aspiring IoT & Embedded Systems Engineer and IT Undergraduate specializing in C/C++, Python, Java, firmware, and cybersecurity.">
+    <meta name="keywords"
+        content="Bajithan Sivathasan, IoT Engineer, Embedded Systems, RFID Attendance, University of Kelaniya, Firmware Developer, Cybersecurity, Portfolio">
+    <meta name="author" content="Bajithan Sivathasan">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons via CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-accent">&lt;</span>BAJITHAN<span class="logo-accent"> /&gt;</span>
+            </a>
+
+            <nav class="navbar" id="navbar">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#awards" class="nav-link">Awards</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero / Home Section -->
+    <section id="hero" class="hero-section">
+        <!-- SVG Circuit Background Animation -->
+        <div class="hero-bg-wrapper">
+            <svg class="circuit-bg" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="line-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="var(--accent-teal)" stop-opacity="0.8" />
+                        <stop offset="100%" stop-color="var(--accent-blue)" stop-opacity="0" />
+                    </linearGradient>
+                    <linearGradient id="line-grad-2" x1="100%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="var(--accent-blue)" stop-opacity="0.8" />
+                        <stop offset="100%" stop-color="var(--accent-teal)" stop-opacity="0" />
+                    </linearGradient>
+                </defs>
+                <!-- Tech grids -->
+                <g class="grid-lines" stroke="rgba(255, 255, 255, 0.02)" stroke-width="0.1">
+                    <line x1="10" y1="0" x2="10" y2="100" />
+                    <line x1="20" y1="0" x2="20" y2="100" />
+                    <line x1="30" y1="0" x2="30" y2="100" />
+                    <line x1="40" y1="0" x2="40" y2="100" />
+                    <line x1="50" y1="0" x2="50" y2="100" />
+                    <line x1="60" y1="0" x2="60" y2="100" />
+                    <line x1="70" y1="0" x2="70" y2="100" />
+                    <line x1="80" y1="0" x2="80" y2="100" />
+                    <line x1="90" y1="0" x2="90" y2="100" />
+                    <line x1="0" y1="20" x2="100" y2="20" />
+                    <line x1="0" y1="40" x2="100" y2="40" />
+                    <line x1="0" y1="60" x2="100" y2="60" />
+                    <line x1="0" y1="80" x2="100" y2="80" />
+                </g>
+                <!-- Glowing circuit pathways -->
+                <path d="M-10,30 L30,30 L40,45 L70,45 L80,60 L110,60" fill="none" stroke="url(#line-grad-1)"
+                    stroke-width="0.3" class="circuit-path path-1" />
+                <path d="M110,20 L80,20 L70,35 L40,35 L30,50 L-10,50" fill="none" stroke="url(#line-grad-2)"
+                    stroke-width="0.3" class="circuit-path path-2" />
+                <path d="M20,-10 L20,40 L35,55 L35,110" fill="none" stroke="url(#line-grad-1)" stroke-width="0.25"
+                    class="circuit-path path-3" />
+                <path d="M80,110 L80,70 L65,55 L65,-10" fill="none" stroke="url(#line-grad-2)" stroke-width="0.25"
+                    class="circuit-path path-4" />
+
+                <!-- Moving Nodes / Signal particles -->
+                <circle r="0.6" fill="var(--accent-teal)" class="signal-dot dot-1" />
+                <circle r="0.6" fill="var(--accent-blue)" class="signal-dot dot-2" />
+                <circle r="0.5" fill="var(--accent-teal)" class="signal-dot dot-3" />
+                <circle r="0.5" fill="var(--accent-blue)" class="signal-dot dot-4" />
+            </svg>
+        </div>
+
+        <div class="hero-container container">
+            <div class="hero-content">
+                <span class="hero-subtitle">WELCOME TO MY DIGITAL WORKSPACE</span>
+                <h1 class="hero-title">Bajithan Sivathasan</h1>
+                <h2 class="hero-role">Aspiring IoT & Embedded Systems Engineer</h2>
+                <p class="hero-tagline">Building robust, real-world hardware & firmware solutions that bridge the gap
+                    between physical sensors and cloud systems.</p>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="profile-glow-ring"></div>
+                <div class="profile-image-container">
+                    <img src="assets/images/profile.jpg" alt="Bajithan Sivathasan Profile Photo" class="profile-img">
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll down to About section"><i
+                    class="fa-solid fa-chevron-down scroll-bounce"></i></a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <h2 class="section-title text-center"><span class="title-number">01.</span> About Me</h2>
+            <div class="section-title-line"></div>
+
+            <div class="about-grid">
+                <div class="about-text-container">
+                    <p class="about-para highlight-para">
+                        I am driven by a passion for the seamless intersection of physical hardware and digital systems.
+                        What drew me into the world of Internet of Things (IoT) and Embedded Systems is the ability to
+                        write code that interacts directly with physical realities—turning raw sensory inputs into
+                        meaningful data and taking logical operations into physical mechanical control.
+                    </p>
+                    <p class="about-para">
+                        Currently, I am an Information Technology undergraduate at the <strong>University of
+                            Kelaniya</strong> (expected graduation 2029). Based in Jaffna, Sri Lanka, I spend my time
+                        exploring and mastering low-level programming, microcontrollers, and modern systems
+                        architecture. I primarily develop solutions utilizing <strong>C, C++, Python, and Java</strong>
+                        to build performant, stable applications and firmware.
+                    </p>
+
+                    <!-- Quick Facts Grid -->
+                    <div class="facts-grid">
+                        <div class="fact-card">
+                            <div class="fact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="fact-info">
+                                <span class="fact-label">Location</span>
+                                <span class="fact-value">Jaffna, Sri Lanka</span>
+                            </div>
+                        </div>
+                        <div class="fact-card">
+                            <div class="fact-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="fact-info">
+                                <span class="fact-label">Education</span>
+                                <span class="fact-value">University of Kelaniya (IT Undergraduate)</span>
+                            </div>
+                        </div>
+                        <div class="fact-card">
+                            <div class="fact-icon"><i class="fa-solid fa-language"></i></div>
+                            <div class="fact-info">
+                                <span class="fact-label">Languages</span>
+                                <span class="fact-value">English (Professional), Tamil (Native)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cta-container">
+                        <a href="assets/cv/Bajithan_Sivathasan_CV.pdf" download class="btn btn-download-cv">
+                            <i class="fa-solid fa-file-arrow-down icon-left"></i> Download CV
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding section-bg-alt">
+        <div class="container">
+            <h2 class="section-title text-center"><span class="title-number">02.</span> Technical Skills</h2>
+            <div class="section-title-line"></div>
+
+            <div class="skills-grid">
+                <!-- Group 1: Programming Languages -->
+                <div class="skills-category-card">
+                    <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skills-badges">
+                        <span class="skill-badge">C</span>
+                        <span class="skill-badge">C++</span>
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">Java</span>
+                    </div>
+                </div>
+
+                <!-- Group 2: Web Development -->
+                <div class="skills-category-card">
+                    <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3 class="category-title">Web Development</h3>
+                    <div class="skills-badges">
+                        <span class="skill-badge">HTML5</span>
+                        <span class="skill-badge">CSS3</span>
+                    </div>
+                </div>
+
+                <!-- Group 3: IoT & Embedded -->
+                <div class="skills-category-card">
+                    <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3 class="category-title">IoT &amp; Embedded</h3>
+                    <div class="skills-badges">
+                        <span class="skill-badge">IoT Systems</span>
+                        <span class="skill-badge">Embedded Systems</span>
+                        <span class="skill-badge">RFID Systems</span>
+                        <span class="skill-badge">Firmware Development</span>
+                    </div>
+                </div>
+
+                <!-- Group 4: Cybersecurity -->
+                <div class="skills-category-card">
+                    <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="category-title">Cybersecurity</h3>
+                    <div class="skills-badges">
+                        <span class="skill-badge">Network Security Fundamentals</span>
+                        <span class="skill-badge">Threat Detection</span>
+                        <span class="skill-badge">Security Tooling</span>
+                    </div>
+                </div>
+
+                <!-- Group 5: Other Competencies -->
+                <div class="skills-category-card">
+                    <div class="card-icon"><i class="fa-solid fa-gears"></i></div>
+                    <h3 class="category-title">Other &amp; Professional</h3>
+                    <div class="skills-badges">
+                        <span class="skill-badge">Hardware &amp; Engineering Fundamentals</span>
+                        <span class="skill-badge">Analytical Thinking</span>
+                        <span class="skill-badge">Team Collaboration</span>
+                        <span class="skill-badge">Rapid Learning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+        <div class="container">
+            <h2 class="section-title text-center"><span class="title-number">03.</span> Featured Projects</h2>
+            <div class="section-title-line"></div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: RFID Attendance Marking System -->
+                <article class="project-card">
+                    <div class="project-image-box">
+                        <video class="project-img project-video" autoplay loop muted playsinline
+                            poster="assets/projects/rfid-attendance.jpg">
+                            <source src="assets/projects/rfid-attendance.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="project-overlay">
+                            <span class="project-category-badge">Hardware / IoT Deployed</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-card-title">RFID-Based Attendance Marking System</h3>
+                        <p class="project-description">
+                            A real-world deployed IoT hardware solution designed and built for a school's Prefect Board.
+                            This group project automates daily attendance tracking, replacing vulnerable manual
+                            processes with custom firmware logging via RFID badges. Engineered to run securely in a
+                            real-world, high-traffic environment.
+                        </p>
+                        <div class="project-skills-tags">
+                            <span class="proj-tag">IoT</span>
+                            <span class="proj-tag">Embedded Systems</span>
+                            <span class="proj-tag">RFID Systems</span>
+                            <span class="proj-tag">C/C++</span>
+                            <span class="proj-tag">Firmware Development</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Task Management System -->
+                <article class="project-card">
+                    <div class="project-image-box">
+                        <video class="project-img project-video" autoplay loop muted playsinline
+                            poster="assets/projects/task-management.jpg">
+                            <source src="assets/projects/task-management-system.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="project-overlay">
+                            <span class="project-category-badge">Web Application</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-card-title">Task Management System</h3>
+                        <p class="project-description">
+                            A highly responsive web application built to help individuals and teams organize, create,
+                            and track tasks. Focused on productivity enhancement, this interface utilizes clean HTML/CSS
+                            elements to ensure clean aesthetics, rapid rendering speed, and clean responsiveness across
+                            mobile and desktop layout platforms.
+                        </p>
+                        <div class="project-skills-tags">
+                            <span class="proj-tag">HTML</span>
+                            <span class="proj-tag">CSS</span>
+                            <span class="proj-tag">Web Development</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Bajithan/Task-Management-System.git" class="project-link-icon"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="View Task Management System source on GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Supermarket System -->
+                <article class="project-card">
+                    <div class="project-image-box">
+                        <video class="project-img project-video" autoplay loop muted playsinline
+                            poster="assets/projects/supermarket-system.jpg">
+                            <source src="assets/projects/supermarket-system.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="project-overlay">
+                            <span class="project-category-badge">Desktop Application</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-card-title">Supermarket Inventory &amp; Sales System</h3>
+                        <p class="project-description">
+                            A robust Java Swing desktop application designed as a group collaboration to manage sales
+                            operations and inventory tracking. Features an interactive interface for cashiers, automatic
+                            catalog low-stock warning indicators, secure employee logs, and quick checkout ticket
+                            printing capabilities.
+                        </p>
+                        <div class="project-skills-tags">
+                            <span class="proj-tag">Java</span>
+                            <span class="proj-tag">Software Design</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section section-padding section-bg-alt">
+        <div class="container">
+            <h2 class="section-title text-center"><span class="title-number">04.</span> Certifications</h2>
+            <div class="section-title-line"></div>
+            <p class="section-subtitle-text text-center">Click on any certificate to view full scale</p>
+
+            <div class="cert-awards-grid">
+                <!-- Certificate 1: Google Cybersecurity -->
+                <div class="cert-card-item zoomable-card" data-image="assets/certificates/google-cybersecurity.jpg">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/certificates/google-cybersecurity.jpg"
+                            alt="Google Cybersecurity Professional Certificate Coursera" class="cert-img">
+                        <div class="zoom-icon-overlay">
+                            <i class="fa-solid fa-maximize"></i>
+                        </div>
+                    </div>
+                    <div class="cert-card-details">
+                        <h3 class="cert-card-title">Google Cybersecurity Professional Certificate</h3>
+                        <span class="cert-issuer">Coursera</span>
+                        <p class="cert-note">Developed fundamental competence in network security configurations,
+                            hands-on Linux security controls, threat identification and intelligence analysis, and
+                            operational experience with security diagnostic tools.</p>
+                    </div>
+                </div>
+
+                <!-- More certificate card items can be duplicated here easily -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards & Achievements Section -->
+    <section id="awards" class="awards-section section-padding">
+        <div class="container">
+            <h2 class="section-title text-center"><span class="title-number">05.</span> Awards &amp; Achievements</h2>
+            <div class="section-title-line"></div>
+            <p class="section-subtitle-text text-center">Click on any award to view certificate in full scale</p>
+
+            <div class="cert-awards-grid">
+
+                <!-- Award 1: Ideasprint 2026 -->
+                <div class="cert-card-item zoomable-card" data-image="assets/awards/ideasprint-2026.jpg">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/awards/ideasprint-2026.jpg" alt="Champion Ideasprint 2026 Award Certificate"
+                            class="cert-img">
+                        <div class="zoom-icon-overlay">
+                            <i class="fa-solid fa-maximize"></i>
+                        </div>
+                    </div>
+                    <div class="cert-card-details">
+                        <span class="award-badge"><i class="fa-solid fa-trophy"></i> Champion</span>
+                        <h3 class="cert-card-title">Ideasprint 2026</h3>
+                        <span class="cert-issuer">IMSSA Science Student Association, University of Kelaniya</span>
+                        <p class="cert-note">Recognized as the 1st place winners for architectural design elegance and
+                            real-world system applicability in solution formulation.</p>
+                    </div>
+                </div>
+
+                <!-- Award 2: SLIOT Finalist -->
+                <div class="cert-card-item zoomable-card" data-image="assets/awards/sliot-finalist.jpg">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/awards/sliot-finalist.jpg" alt="Finalist SLIOT Competition Certificate"
+                            class="cert-img">
+                        <div class="zoom-icon-overlay">
+                            <i class="fa-solid fa-maximize"></i>
+                        </div>
+                    </div>
+                    <div class="cert-card-details">
+                        <span class="award-badge finalist-badge"><i class="fa-solid fa-award"></i> Finalist</span>
+                        <h3 class="cert-card-title">SLIOT (Sri Lanka IoT) Competition</h3>
+                        <span class="cert-issuer">Sri Lanka IoT Committee</span>
+                        <p class="cert-note">Competed among top young engineering talents across Sri Lanka, showcasing
+                            IoT integration stability and device implementation architectures.</p>
+                    </div>
+                </div>
+
+                <!-- Award 3: Startup Spark 2.0 -->
+                <div class="cert-card-item zoomable-card" data-image="assets/awards/startup-spark.jpg">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/awards/startup-spark.jpg" alt="Top 20 Finalist Startup Spark 2.0 Certificate"
+                            class="cert-img">
+                        <div class="zoom-icon-overlay">
+                            <i class="fa-solid fa-maximize"></i>
+                        </div>
+                    </div>
+                    <div class="cert-card-details">
+                        <span class="award-badge finalist-badge"><i class="fa-solid fa-award"></i> Top 20
+                            Finalist</span>
+                        <h3 class="cert-card-title">Startup Spark 2.0</h3>
+                        <span class="cert-issuer">IESL Student Chapter, University of Moratuwa</span>
+                        <p class="cert-note">Shortlisted into the top 20 startup concepts nationwide, evaluated on
+                            feasibility, engineering modeling, and pitching frameworks.</p>
+                    </div>
+                </div>
+
+                <!-- Award 4: TRINOVA -->
+                <div class="cert-card-item zoomable-card" data-image="assets/awards/trinova.jpg">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/awards/trinova.jpg"
+                            alt="Top 10 Finalist TRINOVA Startup Competition Certificate" class="cert-img">
+                        <div class="zoom-icon-overlay">
+                            <i class="fa-solid fa-maximize"></i>
+                        </div>
+                    </div>
+                    <div class="cert-card-details">
+                        <span class="award-badge finalist-badge"><i class="fa-solid fa-award"></i> Top 10
+                            Finalist</span>
+                        <h3 class="cert-card-title">TRINOVA Startup Competition</h3>
+                        <span class="cert-issuer">CINEC Campus &amp; PRYM Technologies</span>
+                        <p class="cert-note">Awarded top-10 distinction for product innovation, system workflow metrics,
+                            and commercial prototype modeling strategies.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding section-bg-alt">
+        <div class="container">
+            <h2 class="section-title text-center"><span class="title-number">06.</span> Get In Touch</h2>
+            <div class="section-title-line"></div>
+
+            <div class="contact-card-box">
+                <div class="contact-header">
+                    <h3 class="contact-card-title">Let's Connect</h3>
+                    <p class="contact-card-tagline">I am currently looking for internship, collaboration, and project
+                        development opportunities. If you have an IoT device concept, a systems firmware challenge, or
+                        simply want to chat, my inbox is always open.</p>
+                </div>
+
+                <div class="contact-info-list">
+                    <a href="mailto:s.bajithan@gmail.com" class="contact-item-link">
+                        <span class="contact-item-icon"><i class="fa-regular fa-envelope"></i></span>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">Email Me</span>
+                            <span class="contact-item-val">s.bajithan@gmail.com</span>
+                        </div>
+                    </a>
+
+                    <a href="https://linkedin.com/in/bajithan-sivathasan/" class="contact-item-link" target="_blank"
+                        rel="noopener noreferrer">
+                        <span class="contact-item-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">LinkedIn</span>
+                            <span class="contact-item-val">linkedin.com/in/bajithan-sivathasan/</span>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/Bajithan" class="contact-item-link" target="_blank"
+                        rel="noopener noreferrer">
+                        <span class="contact-item-icon"><i class="fa-brands fa-github"></i></span>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">GitHub</span>
+                            <span class="contact-item-val">github.com/Bajithan</span>
+                        </div>
+                    </a>
+
+                    <div class="contact-item-link no-click">
+                        <span class="contact-item-icon"><i class="fa-solid fa-map-location-dot"></i></span>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">Location</span>
+                            <span class="contact-item-val">Jaffna, Sri Lanka</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-action">
+                    <a href="mailto:s.bajithan@gmail.com?subject=IoT/Embedded%20Systems%20Inquiry"
+                        class="btn btn-primary btn-large">
+                        <i class="fa-regular fa-envelope icon-left"></i> Send an Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-socials">
+                <a href="mailto:s.bajithan@gmail.com" aria-label="Email Bajithan"><i
+                        class="fa-regular fa-envelope"></i></a>
+                <a href="https://linkedin.com/in/bajithan-sivathasan/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/Bajithan" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+    </footer>
+
+    <!-- Lightbox Zoom Modal Component -->
+    <div class="lightbox" id="lightbox-modal" role="dialog" aria-hidden="true"
+        aria-label="Certificate or Award viewer image lightbox modal">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox zoom modal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-img" id="lightbox-img">
+        </div>
+    </div>
+
+
+    <!-- Custom script JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
