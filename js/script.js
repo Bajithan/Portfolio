@@ -127,6 +127,53 @@ document.addEventListener('DOMContentLoaded', () => {
         currentYearSpan.textContent = new Date().getFullYear();
     }
 
-
+    // ==========================================================================
+    // LAZY LOAD PROJECT VIDEOS ON INTERSECTION
+    // ==========================================================================
+    const lazyVideos = document.querySelectorAll('video.lazy-video');
     
+    if ('IntersectionObserver' in window) {
+        const videoObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const video = entry.target;
+                    const sources = video.querySelectorAll('source');
+                    
+                    sources.forEach(source => {
+                        if (source.dataset.src) {
+                            source.src = source.dataset.src;
+                        }
+                    });
+                    
+                    video.load();
+                    
+                    // Start playing video when in viewport
+                    const playPromise = video.play();
+                    if (playPromise !== undefined) {
+                        playPromise.catch(error => {
+                            console.log("Auto-play prevented or interrupted:", error);
+                        });
+                    }
+                    
+                    video.classList.remove('lazy-video');
+                    observer.unobserve(video);
+                }
+            });
+        });
+        
+        lazyVideos.forEach(video => {
+            videoObserver.observe(video);
+        });
+    } else {
+        // Fallback for browsers that don't support IntersectionObserver
+        lazyVideos.forEach(video => {
+            const sources = video.querySelectorAll('source');
+            sources.forEach(source => {
+                if (source.dataset.src) {
+                    source.src = source.dataset.src;
+                }
+            });
+            video.load();
+        });
+    }
 });

@@ -41,7 +41,7 @@ This website is built using **plain HTML5, CSS3, and modern vanilla JavaScript**
 
 ## 🛠️ Customization & File Replacements
 
-The website has been set up with beautifully labeled placeholder images (as SVGs named `.jpg` for local render support). To complete the website layout:
+To customize the website with your own assets:
 
 1. **Profile Photo**: 
    - Place your profile photo in `assets/images/` and rename it to `profile.jpg`.
