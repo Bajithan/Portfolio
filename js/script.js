@@ -1,179 +1,145 @@
 document.addEventListener('DOMContentLoaded', () => {
-    
-    // ==========================================================================
-    // MOBILE NAVIGATION TOGGLE
-    // ==========================================================================
-    const mobileToggle = document.getElementById('mobile-toggle');
-    const navbar = document.getElementById('navbar');
-    const navLinks = document.querySelectorAll('.nav-link');
-    
-    if (mobileToggle && navbar) {
-        mobileToggle.addEventListener('click', () => {
-            navbar.classList.toggle('active');
-            
-            // Toggle icon bars to X
-            const icon = mobileToggle.querySelector('i');
-            if (navbar.classList.contains('active')) {
-                icon.classList.remove('fa-bars');
-                icon.classList.add('fa-xmark');
-            } else {
-                icon.classList.remove('fa-xmark');
-                icon.classList.add('fa-bars');
-            }
-        });
-        
-        // Close menu when clicking link
-        navLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                navbar.classList.remove('active');
-                const icon = mobileToggle.querySelector('i');
-                if (icon) {
-                    icon.classList.remove('fa-xmark');
-                    icon.classList.add('fa-bars');
-                }
-            });
-        });
-    }
+  // Active dock link highlighting via IntersectionObserver
+  const sections = document.querySelectorAll('section[id], footer[id]');
+  const dockLinks = document.querySelectorAll('.dock-link');
 
-    // ==========================================================================
-    // INTERSECTION OBSERVER FOR ACTIVE NAVIGATION LINK HIGHLIGHTING
-    // ==========================================================================
-    const sections = document.querySelectorAll('section');
-    
-    const observerOptions = {
-        root: null,
-        rootMargin: '-30% 0px -60% 0px', // Highlights as section is near center
-        threshold: 0
-    };
-    
-    const observerCallback = (entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const activeId = entry.target.getAttribute('id');
-                
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href') === `#${activeId}`) {
-                        link.classList.add('active');
-                    }
-                });
-            }
-        });
-    };
-    
-    const observer = new IntersectionObserver(observerCallback, observerOptions);
-    sections.forEach(section => observer.observe(section));
+  const setActiveDock = (id) => {
+    dockLinks.forEach((link) => {
+      const isMatch = link.getAttribute('data-nav-section') === id;
+      link.classList.toggle('bg-white/20', isMatch);
+      link.classList.toggle('text-white', isMatch);
+      link.classList.toggle('text-white/85', !isMatch);
+    });
+  };
 
-    // ==========================================================================
-    // LIGHTBOX ZOOM COMPONENT FOR CERTIFICATES AND AWARDS
-    // ==========================================================================
-    const zoomableCards = document.querySelectorAll('.zoomable-card');
-    const lightboxModal = document.getElementById('lightbox-modal');
-    const lightboxImg = document.getElementById('lightbox-img');
-    const lightboxClose = document.getElementById('lightbox-close');
-    
-    if (lightboxModal && lightboxImg && lightboxClose) {
-        zoomableCards.forEach(card => {
-            card.addEventListener('click', () => {
-                const imgPath = card.getAttribute('data-image');
-                const imgAlt = card.querySelector('img').getAttribute('alt');
-                
-                // Load details into Lightbox
-                lightboxImg.setAttribute('src', imgPath);
-                lightboxImg.setAttribute('alt', imgAlt);
-                
-                // Activate modal
-                lightboxModal.classList.add('active');
-                lightboxModal.setAttribute('aria-hidden', 'false');
-                document.body.style.overflow = 'hidden'; // Stop page scrolling
-            });
+  if ('IntersectionObserver' in window && sections.length && dockLinks.length) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveDock(entry.target.id);
+          }
         });
-        
-        // Close event handlers
-        const closeLightbox = () => {
-            lightboxModal.classList.remove('active');
-            lightboxModal.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = ''; // Re-enable page scrolling
-            
-            // Clear content after animation completes
-            setTimeout(() => {
-                lightboxImg.setAttribute('src', '');
-                lightboxImg.setAttribute('alt', '');
-            }, 300);
-        };
-        
-        lightboxClose.addEventListener('click', closeLightbox);
-        
-        // Close when clicking overlay backdrop outside image
-        lightboxModal.addEventListener('click', (e) => {
-            if (e.target === lightboxModal) {
-                closeLightbox();
-            }
-        });
-        
-        // Keyboard accessibility: Escape key closes modal
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && lightboxModal.classList.contains('active')) {
-                closeLightbox();
-            }
-        });
-    }
+      },
+      { rootMargin: '-35% 0px -55% 0px', threshold: 0 }
+    );
+    sections.forEach((section) => observer.observe(section));
+  }
 
-    // ==========================================================================
-    // DYNAMIC COPYRIGHT YEAR AUTO-UPDATE
-    // ==========================================================================
-    const currentYearSpan = document.getElementById('current-year');
-    if (currentYearSpan) {
-        currentYearSpan.textContent = new Date().getFullYear();
-    }
+  // Lightbox for Certification and Achievements
+  const lightboxTriggers = document.querySelectorAll('[data-lightbox-src]');
+  const lightboxModal = document.getElementById('lightbox-modal');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxCaption = document.getElementById('lightbox-caption');
+  const lightboxClose = document.getElementById('lightbox-close');
+  let lastFocusedElement = null;
 
-    // ==========================================================================
-    // LAZY LOAD PROJECT VIDEOS ON INTERSECTION
-    // ==========================================================================
-    const lazyVideos = document.querySelectorAll('video.lazy-video');
-    
-    if ('IntersectionObserver' in window) {
-        const videoObserver = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const video = entry.target;
-                    const sources = video.querySelectorAll('source');
-                    
-                    sources.forEach(source => {
-                        if (source.dataset.src) {
-                            source.src = source.dataset.src;
-                        }
-                    });
-                    
-                    video.load();
-                    
-                    // Start playing video when in viewport
-                    const playPromise = video.play();
-                    if (playPromise !== undefined) {
-                        playPromise.catch(error => {
-                            console.log("Auto-play prevented or interrupted:", error);
-                        });
-                    }
-                    
-                    video.classList.remove('lazy-video');
-                    observer.unobserve(video);
-                }
-            });
-        });
-        
-        lazyVideos.forEach(video => {
-            videoObserver.observe(video);
-        });
-    } else {
-        // Fallback for browsers that don't support IntersectionObserver
-        lazyVideos.forEach(video => {
-            const sources = video.querySelectorAll('source');
-            sources.forEach(source => {
-                if (source.dataset.src) {
-                    source.src = source.dataset.src;
-                }
-            });
-            video.load();
-        });
+  const openModal = (modalEl) => {
+    lastFocusedElement = document.activeElement;
+    modalEl.classList.remove('hidden');
+    modalEl.classList.add('flex');
+    modalEl.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  };
+
+  const closeModal = (modalEl) => {
+    modalEl.classList.add('hidden');
+    modalEl.classList.remove('flex');
+    modalEl.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+      lastFocusedElement.focus();
+      lastFocusedElement = null;
     }
+  };
+
+  const closeLightbox = () => {
+    if (!lightboxModal || lightboxModal.classList.contains('hidden')) return;
+    closeModal(lightboxModal);
+    lightboxImg.removeAttribute('src');
+    lightboxImg.setAttribute('alt', '');
+    if (lightboxCaption) lightboxCaption.textContent = '';
+  };
+
+  if (lightboxModal && lightboxImg && lightboxClose) {
+    lightboxTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const src = trigger.getAttribute('data-lightbox-src');
+        const alt = trigger.getAttribute('data-lightbox-alt') || '';
+        lightboxImg.setAttribute('src', src);
+        lightboxImg.setAttribute('alt', alt);
+        if (lightboxCaption) lightboxCaption.textContent = alt;
+        openModal(lightboxModal);
+        lightboxClose.focus();
+      });
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightboxModal.addEventListener('click', (event) => {
+      if (event.target === lightboxModal) {
+        closeLightbox();
+      }
+    });
+  }
+
+  // Project video preview modal (preload="none", muted, playsinline; loads & plays only on open)
+  const previewTriggers = document.querySelectorAll('[data-project-preview]');
+  const videoModal = document.getElementById('video-modal');
+  const videoTitle = document.getElementById('video-modal-title');
+  const videoPlayer = document.getElementById('video-modal-player');
+  const videoClose = document.getElementById('video-modal-close');
+
+  const closeVideoModal = () => {
+    if (!videoModal || videoModal.classList.contains('hidden')) return;
+    if (videoPlayer) {
+      videoPlayer.pause();
+    }
+    closeModal(videoModal);
+  };
+
+  if (videoModal && videoPlayer && videoClose) {
+    previewTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const videoSrc = trigger.getAttribute('data-video');
+        const posterSrc = trigger.getAttribute('data-poster') || '';
+        const titleText = trigger.getAttribute('data-title') || 'Project Demo';
+
+        if (videoTitle) videoTitle.textContent = titleText;
+        if (posterSrc) {
+          videoPlayer.setAttribute('poster', posterSrc);
+        } else {
+          videoPlayer.removeAttribute('poster');
+        }
+
+        if (videoPlayer.getAttribute('src') !== videoSrc) {
+          videoPlayer.setAttribute('src', videoSrc);
+          videoPlayer.load();
+        }
+
+        openModal(videoModal);
+        videoClose.focus();
+
+        const playPromise = videoPlayer.play();
+        if (playPromise !== undefined) {
+          playPromise.catch(() => {
+            // Playback may be deferred by browser policy; user can press play in controls
+          });
+        }
+      });
+    });
+
+    videoClose.addEventListener('click', closeVideoModal);
+    videoModal.addEventListener('click', (event) => {
+      if (event.target === videoModal) {
+        closeVideoModal();
+      }
+    });
+  }
+
+  // Close active modal on Escape
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    closeLightbox();
+    closeVideoModal();
+  });
 });
