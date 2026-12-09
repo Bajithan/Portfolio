@@ -4,17 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bajithan Sivathasan | Embedded &amp; Mobile Developer Portfolio</title>
+  <title>Bajithan Sivathasan | AIoT Engineering &amp; Product Portfolio</title>
 
   <meta name="description"
-    content="IT Undergraduate at the University of Kelaniya building working systems end to end, from ESP32 firmware and IoT wireless links to Flutter mobile apps and full-stack web systems.">
+    content="IT undergraduate at the University of Kelaniya building AIoT and full-stack software products end to end — from ESP32 firmware and Flutter apps to customer discovery, pitching, and live deployment.">
   <meta name="author" content="Bajithan Sivathasan">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bajithan Sivathasan | Embedded &amp; Web Developer Portfolio">
+  <meta property="og:title" content="Bajithan Sivathasan | AIoT Engineering &amp; Product Portfolio">
   <meta property="og:description"
-    content="IT Undergraduate at the University of Kelaniya building working systems end to end, from ESP32 firmware and IoT wireless links to Flutter mobile apps and full-stack web systems.">
+    content="IT undergraduate at the University of Kelaniya building AIoT and full-stack software products end to end — from ESP32 firmware and Flutter apps to customer discovery, pitching, and live deployment.">
   <meta property="og:url" content="https://bajithan.github.io/Portfolio/">
   <meta property="og:image" content="assets/images/profile.jpg">
 
@@ -24,6 +24,33 @@
 
   <!-- Preload Hero Portrait -->
   <link rel="preload" as="image" href="assets/images/profile.jpg">
+
+  <!-- Structured Data (JSON-LD Person Schema) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Bajithan Sivathasan",
+      "url": "https://bajithan.github.io/Portfolio/",
+      "image": "https://bajithan.github.io/Portfolio/assets/images/profile.jpg",
+      "email": "mailto:s.bajithan@gmail.com",
+      "jobTitle": "IT Undergraduate — Engineering, Product & AIoT",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Kelaniya"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jaffna / Colombo",
+        "addressCountry": "LK"
+      },
+      "knowsLanguage": ["English", "Tamil"],
+      "sameAs": [
+        "https://github.com/Bajithan",
+        "https://linkedin.com/in/bajithan-sivathasan/"
+      ]
+    }
+  </script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -92,83 +119,106 @@
   class="bg-gallery text-ink font-sans antialiased min-h-screen overflow-x-hidden selection:bg-ink selection:text-white">
 
   <!-- 1. HERO SECTION -->
+  <!-- Data source: data/profile.json -->
   <section id="top"
     class="bg-gradient-to-b from-studioDeep via-studio to-ink text-white relative overflow-hidden min-h-screen flex flex-col justify-between">
 
     <!-- Contained Studio Portrait (1202x1389) + Dark Bottom Fade -->
     <div class="absolute inset-0 z-0 flex justify-center items-end pointer-events-none">
       <div class="relative w-full max-w-[680px] h-full flex items-end justify-center">
-        <img src="assets/images/profile.jpg" alt="Portrait of Bajithan Sivathasan" width="1202" height="1389"
-          decoding="async" class="w-full h-full max-h-screen object-cover object-top hero-portrait-mask">
+        <img id="hero-portrait" src="assets/images/profile.jpg" alt="Portrait of Bajithan Sivathasan" width="1202"
+          height="1389" decoding="async" class="w-full h-full max-h-screen object-cover object-top hero-portrait-mask">
       </div>
-      <div class="absolute inset-x-0 bottom-0 h-72 sm:h-80 bg-gradient-to-t from-ink/95 via-ink/70 to-transparent">
+      <div class="absolute inset-x-0 bottom-0 h-80 sm:h-96 bg-gradient-to-t from-ink via-ink/80 to-transparent">
       </div>
     </div>
 
     <!-- Top Studio Header Bar -->
     <header
-      class="relative z-20 max-w-7xl w-full mx-auto px-6 sm:px-10 pt-6 sm:pt-8 flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-      <div class="flex items-center gap-2.5 flex-wrap">
-        <a href="#top"
-          class="px-3.5 py-1.5 rounded-full bg-ink/65 backdrop-blur-sm text-xs sm:text-sm font-medium tracking-tight text-white hover:bg-ink/85 transition-colors">
+      class="relative z-20 max-w-7xl w-full mx-auto px-5 sm:px-10 pt-5 sm:pt-8 flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+      <div class="flex items-center gap-2 sm:gap-2.5 flex-wrap">
+        <a href="#top" id="hero-brand-mark"
+          class="px-3.5 py-1.5 rounded-full bg-ink/70 backdrop-blur-sm text-xs sm:text-sm font-medium tracking-tight text-white hover:bg-ink/90 transition-colors">
           &copy; Code by Bajithan
         </a>
-        <a href="https://github.com/Bajithan" target="_blank" rel="noopener noreferrer"
-          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-ink/65 border border-white/30 text-xs font-medium text-white hover:bg-white hover:text-ink transition-colors">
+        <a id="hero-github-link" href="https://github.com/Bajithan" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-ink/70 border border-white/30 text-xs font-medium text-white hover:bg-white hover:text-ink transition-colors">
           <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
           </svg>
           <span>GitHub</span>
         </a>
-        <a href="https://linkedin.com/in/bajithan-sivathasan/" target="_blank" rel="noopener noreferrer"
-          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-ink/65 border border-white/30 text-xs font-medium text-white hover:bg-white hover:text-ink transition-colors">
+        <a id="hero-linkedin-link" href="https://linkedin.com/in/bajithan-sivathasan/" target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-ink/70 border border-white/30 text-xs font-medium text-white hover:bg-white hover:text-ink transition-colors">
           <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+            <path
+              d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
           </svg>
           <span>LinkedIn</span>
         </a>
       </div>
-      <div class="bg-ink/55 backdrop-blur-sm border border-white/15 rounded-2xl px-4 py-3 max-w-xs sm:text-right">
-        <p class="text-xs sm:text-sm text-white leading-relaxed">
-          IT Undergraduate &amp; Software Engineering Intern Candidate building embedded systems, IoT, mobile and web
-          apps.
-        </p>
-      </div>
-    </header>
 
-    <!-- Middle Overlay: Availability Pill (Left) + Role Card (Right) -->
-    <div
-      class="relative z-10 max-w-7xl w-full mx-auto px-6 sm:px-10 flex-1 grid grid-cols-1 lg:grid-cols-12 items-end pt-44 sm:pt-48 lg:pt-24 pb-6 gap-4">
-      <div class="lg:col-span-6 pb-2 lg:pb-10">
+      <div class="flex flex-col items-start sm:items-end gap-2">
         <div
-          class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ink/75 backdrop-blur-sm border border-white/20 text-xs font-mono text-white">
+          class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ink/75 backdrop-blur-sm border border-white/20 text-xs font-mono text-white">
           <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0" aria-hidden="true"></span>
-          <span>Open to 2027 Internships</span>
+          <span id="hero-availability">Open to 2027 Internships</span>
         </div>
-      </div>
-
-      <div class="lg:col-span-6 pb-4 lg:pb-10 flex flex-col items-start lg:items-end">
-        <div
-          class="flex flex-col items-start gap-2 bg-ink/65 backdrop-blur-sm px-5 py-4 rounded-2xl border border-white/15">
-          <span class="material-symbols-outlined text-2xl text-white" aria-hidden="true">south_east</span>
-          <p class="font-display text-xl sm:text-2xl font-medium leading-snug text-white">
-            Embedded &amp; Mobile Developer
+        <div class="bg-ink/60 backdrop-blur-sm border border-white/15 rounded-2xl px-4 py-2.5 max-w-xs sm:text-right">
+          <p id="hero-role-badge" class="font-mono text-xs text-white/90">
+            Engineering &middot; Product &amp; Business
           </p>
         </div>
       </div>
-    </div>
+    </header>
 
-    <!-- Bottom Giant Centered White Title -->
-    <div class="relative z-20 w-full overflow-hidden pb-24 sm:pb-28 px-4 sm:px-8 pointer-events-none">
-      <h1
-        class="font-display text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-semibold tracking-tight text-white text-center leading-none sm:whitespace-nowrap">
-        Bajithan Sivathasan
-      </h1>
+    <!-- Bottom Dual-Lens Hero Content -->
+    <div class="relative z-20 max-w-6xl w-full mx-auto px-5 sm:px-10 pt-36 sm:pt-44 pb-24 sm:pb-28 space-y-6">
+      <div id="hero-error-banner" class="hidden rounded-xl bg-ink/90 border border-white/25 px-4 py-3 text-xs font-mono text-white/90"></div>
+
+      <div class="space-y-4 max-w-4xl">
+        <p id="hero-name" class="font-mono text-xs sm:text-sm uppercase tracking-widest text-accent">
+          Bajithan Sivathasan
+        </p>
+        <h1 id="hero-headline"
+          class="font-display text-3xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-white leading-[1.08]">
+          I build AIoT products and take them to market.
+        </h1>
+        <p id="hero-subline" class="text-sm sm:text-base text-white/85 max-w-2xl leading-relaxed">
+          IT undergraduate at the University of Kelaniya building embedded AIoT systems, full-stack software, and taking products from customer discovery to live deployment.
+        </p>
+      </div>
+
+      <!-- Dual-Lens Entry + Core Actions -->
+      <div class="flex flex-wrap items-center gap-3 pt-1">
+        <button type="button" data-lens-trigger="engineering"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-ink text-xs sm:text-sm font-medium hover:bg-gallery transition-colors">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">memory</span>
+          <span>Engineering</span>
+        </button>
+        <button type="button" data-lens-trigger="business"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-ink/80 border border-white/35 text-white text-xs sm:text-sm font-medium hover:bg-white hover:text-ink transition-colors">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">campaign</span>
+          <span>Product &amp; Business</span>
+        </button>
+        <a href="#projects"
+          class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-white/25 bg-ink/55 text-white/95 text-xs sm:text-sm font-medium hover:bg-white/15 transition-colors">
+          <span>View Projects</span>
+          <span class="material-symbols-outlined text-base" aria-hidden="true">south_east</span>
+        </a>
+        <a id="hero-cv-link" href="assets/cv/Bajithan_Sivathasan_CV.pdf" download="Bajithan_Sivathasan_CV.pdf"
+          class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-white/25 bg-ink/55 text-white/95 text-xs sm:text-sm font-medium hover:bg-white/15 transition-colors">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+          <span id="hero-cv-label">Download CV</span>
+        </a>
+      </div>
     </div>
 
     <!-- Floating Bottom-Center Pill Dock Navigation -->
     <nav aria-label="Primary navigation"
-      class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 max-w-[calc(100vw-2rem)] bg-ink/95 backdrop-blur border border-white/20 rounded-full px-2.5 sm:px-3 py-2 shadow-2xl flex items-center gap-1 sm:gap-1.5">
+      class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 max-w-[calc(100vw-1.5rem)] bg-ink/95 backdrop-blur border border-white/20 rounded-full px-2.5 sm:px-3 py-2 shadow-2xl flex items-center gap-1 sm:gap-1.5">
       <a href="#top" data-nav-section="top" title="Home" aria-label="Home"
         class="dock-link w-9 h-9 rounded-full flex items-center justify-center text-white/85 hover:text-white hover:bg-white/10 transition-colors">
         <span class="material-symbols-outlined text-lg" aria-hidden="true">home</span>
@@ -183,12 +233,17 @@
       </a>
       <a href="#top" title="Bajithan Sivathasan" aria-label="Back to top"
         class="w-9 h-9 rounded-full overflow-hidden border border-white/40 mx-0.5 sm:mx-1 flex-shrink-0">
-        <img src="assets/images/profile.jpg" alt="Bajithan Sivathasan" width="1202" height="1389"
+        <img id="dock-avatar" src="assets/images/profile.jpg" alt="Bajithan Sivathasan" width="1202" height="1389"
           class="w-full h-full object-cover object-top">
       </a>
       <a href="#projects" data-nav-section="projects" title="Projects" aria-label="Projects"
         class="dock-link w-9 h-9 rounded-full flex items-center justify-center text-white/85 hover:text-white hover:bg-white/10 transition-colors">
         <span class="material-symbols-outlined text-lg" aria-hidden="true">folder_code</span>
+      </a>
+      <a href="#leadership" data-nav-section="leadership" title="Leadership &amp; Pitching"
+        aria-label="Leadership and Pitching"
+        class="dock-link hidden sm:flex w-9 h-9 rounded-full items-center justify-center text-white/85 hover:text-white hover:bg-white/10 transition-colors">
+        <span class="material-symbols-outlined text-lg" aria-hidden="true">campaign</span>
       </a>
       <a href="#certification" data-nav-section="certification" title="Certification" aria-label="Certification"
         class="dock-link hidden sm:flex w-9 h-9 rounded-full items-center justify-center text-white/85 hover:text-white hover:bg-white/10 transition-colors">
@@ -198,18 +253,20 @@
         class="dock-link w-9 h-9 rounded-full flex items-center justify-center text-white/85 hover:text-white hover:bg-white/10 transition-colors">
         <span class="material-symbols-outlined text-lg" aria-hidden="true">emoji_events</span>
       </a>
-      <a href="https://github.com/Bajithan" target="_blank" rel="noopener noreferrer" title="GitHub"
-        aria-label="GitHub profile"
+      <a id="dock-github-link" href="https://github.com/Bajithan" target="_blank" rel="noopener noreferrer"
+        title="GitHub" aria-label="GitHub profile"
         class="hidden sm:flex w-9 h-9 rounded-full items-center justify-center text-white/85 hover:text-white hover:bg-white/10 transition-colors">
         <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
         </svg>
       </a>
-      <a href="https://linkedin.com/in/bajithan-sivathasan/" target="_blank" rel="noopener noreferrer" title="LinkedIn"
-        aria-label="LinkedIn profile"
+      <a id="dock-linkedin-link" href="https://linkedin.com/in/bajithan-sivathasan/" target="_blank"
+        rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile"
         class="hidden sm:flex w-9 h-9 rounded-full items-center justify-center text-white/85 hover:text-white hover:bg-white/10 transition-colors">
         <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+          <path
+            d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
         </svg>
       </a>
       <a href="#contact" data-nav-section="contact" title="Contact" aria-label="Contact"
@@ -220,421 +277,148 @@
   </section>
 
   <main>
-    <!-- 2. ABOUT SECTION (Off-White) -->
-    <section id="about" class="bg-gallery border-b border-hairline">
-      <div class="max-w-6xl mx-auto px-6 sm:px-10 py-20 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-        <div class="lg:col-span-7 space-y-6">
-          <h2 class="font-display text-2xl sm:text-4xl font-medium text-ink leading-snug">
-            Building working systems end to end, from ESP32 firmware to Flutter apps and full-stack web systems.
-          </h2>
-          <div class="flex flex-wrap items-center gap-4 pt-2">
-            <a href="#projects"
-              class="px-7 py-3.5 rounded-full bg-ink text-white text-sm font-medium hover:bg-studioDeep transition-colors">
-              View Projects
-            </a>
-            <a href="assets/cv/Bajithan_Sivathasan_CV.pdf" download
-              class="px-7 py-3.5 rounded-full border border-ink text-ink text-sm font-medium hover:bg-ink hover:text-white transition-colors">
-              Download CV
-            </a>
-          </div>
-        </div>
+    <noscript>
+      <div class="bg-ink text-white text-center text-xs font-mono py-3 px-4">
+        JavaScript is required to load portfolio content from JSON files in <code>data/</code>.
+      </div>
+    </noscript>
 
-        <div class="lg:col-span-5 space-y-5 text-sm sm:text-base text-inkMuted leading-relaxed">
-          <p>
-            I'm an Information Technology undergraduate at the University of Kelaniya. I like owning the whole stack of
-            a connected product, from firmware and wireless links to the app and backend. I work in Git-based teams with
-            feature branches, pull requests and code review.
-          </p>
-          <p class="font-mono text-xs text-ink pt-4 border-t border-hairline">
-            Jaffna, Sri Lanka &middot; B.IT, University of Kelaniya (Expected 2029) &middot; English, Tamil
-          </p>
-        </div>
+    <!-- 2. ABOUT SECTION (Off-White) -->
+    <!-- Data source: data/profile.json -->
+    <section id="about" class="bg-gallery border-b border-hairline">
+      <div id="about-container" class="max-w-6xl mx-auto px-5 sm:px-10 py-16 sm:py-24">
+        <p class="font-mono text-xs text-inkMuted">Loading profile...</p>
       </div>
     </section>
 
     <!-- 3. CAPABILITIES SECTION (White) -->
+    <!-- Data source: data/skills.json -->
     <section id="skills" class="bg-surface border-b border-hairline">
-      <div class="max-w-6xl mx-auto px-6 sm:px-10 py-16 sm:py-20">
-        <div class="flex items-baseline justify-between gap-4 mb-10">
-          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink">Capabilities</h2>
-          <span class="font-mono text-xs text-inkMuted uppercase tracking-wider">Technical Stack</span>
+      <div class="max-w-6xl mx-auto px-5 sm:px-10 py-16 sm:py-20">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-10">
+          <div>
+            <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink">Capabilities</h2>
+            <p class="font-mono text-xs text-inkMuted uppercase tracking-wider mt-1">Engineering &amp; Product Stack</p>
+          </div>
+          <div id="skills-filters" role="group" aria-label="Filter capabilities"
+            class="inline-flex flex-wrap items-center gap-2">
+            <button type="button" data-filter-group="skills" data-filter="all" aria-pressed="true"
+              class="px-4 py-1.5 rounded-full text-xs font-mono border border-ink bg-ink text-white transition-colors">
+              All
+            </button>
+            <button type="button" data-filter-group="skills" data-filter="engineering" aria-pressed="false"
+              class="px-4 py-1.5 rounded-full text-xs font-mono border border-hairline bg-gallery text-inkMuted hover:border-ink hover:text-ink transition-colors">
+              Engineering
+            </button>
+            <button type="button" data-filter-group="skills" data-filter="business" aria-pressed="false"
+              class="px-4 py-1.5 rounded-full text-xs font-mono border border-hairline bg-gallery text-inkMuted hover:border-ink hover:text-ink transition-colors">
+              Product &amp; Business
+            </button>
+          </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
-          <div class="p-6 rounded-2xl bg-gallery border border-hairline space-y-4">
-            <h3 class="font-display text-lg font-semibold text-ink">Embedded &amp; IoT</h3>
-            <ul class="space-y-2 text-sm text-inkMuted">
-              <li>C / C++</li>
-              <li>ESP32 firmware</li>
-              <li>LoRa</li>
-              <li>RFID systems</li>
-              <li>Radar sensing</li>
-              <li>BLE integration</li>
-            </ul>
-          </div>
-
-          <div class="p-6 rounded-2xl bg-gallery border border-hairline space-y-4">
-            <h3 class="font-display text-lg font-semibold text-ink">Mobile &amp; Web</h3>
-            <ul class="space-y-2 text-sm text-inkMuted">
-              <li>Flutter &amp; Dart</li>
-              <li>Firebase (Firestore)</li>
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>JavaScript / HTML / CSS</li>
-            </ul>
-          </div>
-
-          <div class="p-6 rounded-2xl bg-gallery border border-hairline space-y-4">
-            <h3 class="font-display text-lg font-semibold text-ink">Backend</h3>
-            <ul class="space-y-2 text-sm text-inkMuted">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>PostgreSQL</li>
-              <li>Java</li>
-              <li>Docker</li>
-            </ul>
-          </div>
-
-          <div class="p-6 rounded-2xl bg-gallery border border-hairline space-y-4">
-            <h3 class="font-display text-lg font-semibold text-ink">Practices &amp; Security</h3>
-            <ul class="space-y-2 text-sm text-inkMuted">
-              <li>Git &amp; GitHub workflows</li>
-              <li>Conventional Commits</li>
-              <li>Google Cybersecurity Certificate</li>
-              <li>Network security fundamentals</li>
-            </ul>
-          </div>
+        <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+          <p class="font-mono text-xs text-inkMuted">Loading capabilities...</p>
         </div>
       </div>
     </section>
 
     <!-- 4. SELECTED WORK SECTION (Off-White) -->
+    <!-- Data source: data/projects.json -->
     <section id="projects" class="bg-gallery border-b border-hairline">
-      <div class="max-w-6xl mx-auto px-6 sm:px-10 py-16 sm:py-20">
-        <div class="flex items-baseline justify-between gap-4 mb-10">
-          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink">Selected Work</h2>
-          <span class="font-mono text-xs text-inkMuted uppercase tracking-wider">05 Projects</span>
+      <div class="max-w-6xl mx-auto px-5 sm:px-10 py-16 sm:py-20">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-10">
+          <div class="flex items-baseline gap-3">
+            <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink">Selected Work</h2>
+            <span id="projects-count" class="font-mono text-xs text-inkMuted uppercase tracking-wider"></span>
+          </div>
+          <div id="projects-filters" role="group" aria-label="Filter projects"
+            class="inline-flex flex-wrap items-center gap-2">
+            <button type="button" data-filter-group="projects" data-filter="all" aria-pressed="true"
+              class="px-4 py-1.5 rounded-full text-xs font-mono border border-ink bg-ink text-white transition-colors">
+              All
+            </button>
+            <button type="button" data-filter-group="projects" data-filter="engineering" aria-pressed="false"
+              class="px-4 py-1.5 rounded-full text-xs font-mono border border-hairline bg-surface text-inkMuted hover:border-ink hover:text-ink transition-colors">
+              Engineering
+            </button>
+            <button type="button" data-filter-group="projects" data-filter="business" aria-pressed="false"
+              class="px-4 py-1.5 rounded-full text-xs font-mono border border-hairline bg-surface text-inkMuted hover:border-ink hover:text-ink transition-colors">
+              Product &amp; Business
+            </button>
+          </div>
         </div>
 
-        <div class="divide-y divide-hairline border-t border-b border-hairline">
-          <!-- Project 1 (Ongoing) -->
-          <article
-            class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-start hover:bg-surface/70 px-4 -mx-4 rounded-2xl transition-colors">
-            <div class="md:col-span-4 space-y-2">
-              <div class="flex flex-wrap items-center gap-2.5">
-                <h3 class="font-display text-xl font-semibold text-ink">Bike Garage Management System</h3>
-                <span
-                  class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-accent text-ink font-mono text-xs font-medium">
-                  Ongoing
-                </span>
-              </div>
-              <!-- TODO: Add Bike Garage Management System GitHub link:
-              <a href="https://github.com/Bajithan/..." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-mono text-inkMuted hover:text-ink transition-colors">
-                <span>GitHub</span>
-                <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_outward</span>
-              </a>
-              -->
-            </div>
-            <div class="md:col-span-5 text-sm text-inkMuted leading-relaxed">
-              Full-stack system for a real motorcycle service garage in Jaffna, replacing paper records. Covers intake,
-              repair approvals, inventory, invoicing and live job tracking, with role-based access control and an
-              API-first design. Written from client interviews and on-site observation, with a full requirements
-              specification .
-            </div>
-            <div class="md:col-span-3 md:text-right font-mono text-xs text-ink leading-relaxed">
-              Python &middot; FastAPI &middot; PostgreSQL &middot; React &middot; TypeScript &middot; Docker
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article
-            class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-start hover:bg-surface/70 px-4 -mx-4 rounded-2xl transition-colors">
-            <div class="md:col-span-4 space-y-3">
-              <h3 class="font-display text-xl font-semibold text-ink">IoT Railway Train Tracking System</h3>
-              <div>
-                <a href="https://github.com/shakikumar/Railway-Tracking.git" target="_blank" rel="noopener noreferrer"
-                  aria-label="View IoT Railway Train Tracking System source on GitHub"
-                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-hairline hover:border-ink text-xs font-mono text-inkMuted hover:text-ink bg-surface transition-colors">
-                  <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
-                  </svg>
-                  <span>GitHub</span>
-                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_outward</span>
-                </a>
-              </div>
-            </div>
-            <div class="md:col-span-5 text-sm text-inkMuted leading-relaxed">
-              GPS-free train tracking: ESP32 stations send data over LoRa and GSM to Firebase; I built the Flutter
-              driver flow, BLE pairing and app-wide design system.
-            </div>
-            <div class="md:col-span-3 md:text-right font-mono text-xs text-ink">
-              ESP32 &middot; LoRa &middot; Flutter
-            </div>
-          </article>
-
-          <!-- Project 3 (Video & Poster Preview) -->
-          <article
-            class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-start hover:bg-surface/70 px-4 -mx-4 rounded-2xl transition-colors">
-            <div class="md:col-span-4 space-y-3">
-              <h3 class="font-display text-xl font-semibold text-ink">RFID Attendance System for Prefect Board</h3>
-              <div>
-                <button type="button" data-project-preview data-video="assets/projects/rfid-attendance.mp4"
-                  data-poster="" data-title="RFID Attendance System for Prefect Board"
-                  aria-label="Preview demo video for RFID Attendance System for Prefect Board"
-                  class="group inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-hairline hover:border-ink text-xs font-mono text-ink transition-colors">
-                  <span class="material-symbols-outlined text-sm text-inkMuted group-hover:text-ink transition-colors"
-                    aria-hidden="true">play_arrow</span>
-                  <span>Preview Demo</span>
-                </button>
-              </div>
-            </div>
-            <div class="md:col-span-5 text-sm text-inkMuted leading-relaxed">
-              Tamper-resistant attendance using RFID badges and custom firmware, deployed at a school.
-            </div>
-            <div class="md:col-span-3 md:text-right font-mono text-xs text-ink">
-              C/C++ &middot; RFID &middot; Firmware
-            </div>
-          </article>
-
-          <!-- Project 4 (GitHub Link + Video & Poster Preview) -->
-          <article
-            class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-start hover:bg-surface/70 px-4 -mx-4 rounded-2xl transition-colors">
-            <div class="md:col-span-4 space-y-3">
-              <h3 class="font-display text-xl font-semibold text-ink">Task Management System</h3>
-              <div class="flex flex-wrap items-center gap-2.5">
-                <button type="button" data-project-preview data-video="assets/projects/task-management-system.mp4"
-                  data-poster="" data-title="Task Management System"
-                  aria-label="Preview demo video for Task Management System"
-                  class="group inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-hairline hover:border-ink text-xs font-mono text-ink transition-colors">
-                  <span class="material-symbols-outlined text-sm text-inkMuted group-hover:text-ink transition-colors"
-                    aria-hidden="true">play_arrow</span>
-                  <span>Preview Demo</span>
-                </button>
-                <a href="https://github.com/Bajithan/Task-Management-System.git" target="_blank"
-                  rel="noopener noreferrer" aria-label="View Task Management System source on GitHub"
-                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-hairline hover:border-ink text-xs font-mono text-inkMuted hover:text-ink bg-surface transition-colors">
-                  <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
-                  </svg>
-                  <span>GitHub</span>
-                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_outward</span>
-                </a>
-              </div>
-            </div>
-            <div class="md:col-span-5 text-sm text-inkMuted leading-relaxed">
-              Responsive web app to create, organize and track tasks on mobile and desktop.
-            </div>
-            <div class="md:col-span-3 md:text-right font-mono text-xs text-ink">
-              JavaScript &middot; HTML &middot; CSS
-            </div>
-          </article>
-
-          <!-- Project 5 (Video & Poster Preview) -->
-          <article
-            class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-start hover:bg-surface/70 px-4 -mx-4 rounded-2xl transition-colors">
-            <div class="md:col-span-4 space-y-3">
-              <h3 class="font-display text-xl font-semibold text-ink">Supermarket Inventory &amp; Sales System</h3>
-              <div>
-                <button type="button" data-project-preview data-video="assets/projects/supermarket-system.mp4"
-                  data-poster="assets/projects/supermarket-system.jpg"
-                  data-title="Supermarket Inventory &amp; Sales System"
-                  aria-label="Preview demo video for Supermarket Inventory and Sales System"
-                  class="group inline-flex items-center gap-2.5 pr-3.5 pl-1.5 py-1.5 rounded-full bg-surface border border-hairline hover:border-ink text-xs font-mono text-ink transition-colors">
-                  <img src="assets/projects/supermarket-system.jpg"
-                    alt="Supermarket Inventory and Sales System preview thumbnail" width="1402" height="790"
-                    loading="lazy" class="w-10 h-6 rounded-full object-cover border border-hairline">
-                  <span>Preview Demo</span>
-                  <span class="material-symbols-outlined text-sm text-inkMuted group-hover:text-ink transition-colors"
-                    aria-hidden="true">play_arrow</span>
-                </button>
-              </div>
-            </div>
-            <div class="md:col-span-5 text-sm text-inkMuted leading-relaxed">
-              Desktop app with a cashier interface, low-stock alerts, secure employee logs and ticket printing.
-            </div>
-            <div class="md:col-span-3 md:text-right font-mono text-xs text-ink">
-              Java Swing
-            </div>
-          </article>
+        <div id="projects-list" class="divide-y divide-hairline border-t border-b border-hairline">
+          <p class="py-8 font-mono text-xs text-inkMuted">Loading projects...</p>
         </div>
       </div>
     </section>
 
-    <!-- 5. CERTIFICATION SECTION (White) -->
+    <!-- 5. LEADERSHIP & PITCHING SECTION (White) -->
+    <!-- Data source: data/leadership.json -->
+    <section id="leadership" class="bg-surface border-b border-hairline hidden">
+      <div class="max-w-6xl mx-auto px-5 sm:px-10 py-16 sm:py-20">
+        <div class="flex items-baseline justify-between gap-4 mb-10">
+          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink">Leadership &amp; Pitching</h2>
+          <span class="font-mono text-xs text-inkMuted uppercase tracking-wider">Product &amp; Field Execution</span>
+        </div>
+
+        <div id="leadership-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch"></div>
+      </div>
+    </section>
+
+    <!-- 6. HOW I WORK SECTION (Off-White) -->
+    <!-- Data source: data/profile.json (howIWork) -->
+    <section id="how-i-work" class="bg-gallery border-b border-hairline">
+      <div class="max-w-6xl mx-auto px-5 sm:px-10 py-16 sm:py-20">
+        <div class="flex items-baseline justify-between gap-4 mb-10">
+          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink">How I work</h2>
+          <span class="font-mono text-xs text-inkMuted uppercase tracking-wider">Discovery to Operations</span>
+        </div>
+
+        <div id="workflow-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 items-stretch">
+          <p class="font-mono text-xs text-inkMuted">Loading workflow...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATION SECTION (White) -->
+    <!-- Data source: data/certifications.json -->
     <section id="certification" class="bg-surface border-b border-hairline">
-      <div class="max-w-6xl mx-auto px-6 sm:px-10 py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-5 sm:px-10 py-16 sm:py-20">
         <div class="flex items-baseline justify-between gap-4 mb-8">
           <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink">Certification</h2>
           <span class="font-mono text-xs text-inkMuted uppercase tracking-wider">Click to expand</span>
         </div>
 
-        <div
-          class="p-6 sm:p-8 rounded-2xl bg-gallery border border-hairline grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center">
-          <div class="md:col-span-4">
-            <button type="button" data-lightbox-src="assets/certificates/google-cybersecurity.jpg"
-              data-lightbox-alt="Google Cybersecurity Professional Certificate from Coursera"
-              aria-label="View full-size Google Cybersecurity Professional Certificate"
-              class="group relative block w-full overflow-hidden rounded-xl border border-hairline bg-surface focus-visible:ring-2">
-              <img src="assets/certificates/google-cybersecurity.jpg"
-                alt="Google Cybersecurity Professional Certificate from Coursera" width="982" height="753"
-                loading="lazy"
-                class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-[1.02]">
-              <span
-                class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-ink/85 text-white font-mono text-xs">
-                <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_full</span>
-                <span>View</span>
-              </span>
-            </button>
-          </div>
-          <div class="md:col-span-8 space-y-2.5">
-            <h3 class="font-display text-lg sm:text-xl font-semibold text-ink">
-              Google Cybersecurity Professional Certificate &middot; Coursera
-            </h3>
-            <p class="text-sm sm:text-base text-inkMuted leading-relaxed">
-              Foundational knowledge in network security, Linux security controls and threat detection, with hands-on
-              use of security tools.
-            </p>
-          </div>
+        <div id="certifications-list" class="space-y-6">
+          <p class="font-mono text-xs text-inkMuted">Loading certifications...</p>
         </div>
       </div>
     </section>
 
-    <!-- 6. ACHIEVEMENTS SECTION (Off-White) -->
+    <!-- 8. ACHIEVEMENTS SECTION (Off-White) -->
+    <!-- Data source: data/achievements.json -->
     <section id="achievements" class="bg-gallery border-b border-hairline">
-      <div class="max-w-6xl mx-auto px-6 sm:px-10 py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-5 sm:px-10 py-16 sm:py-20">
         <div class="flex items-baseline justify-between gap-4 mb-8">
           <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink">Achievements</h2>
-          <span class="font-mono text-xs text-inkMuted uppercase tracking-wider">05 Honors</span>
+          <span id="achievements-count" class="font-mono text-xs text-inkMuted uppercase tracking-wider"></span>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-          <!-- Emphasized Champion Card (Clickable Lightbox) -->
-          <button type="button" data-lightbox-src="assets/awards/ideasprint-2026.jpg"
-            data-lightbox-alt="Champion, ideasprint 2026 certificate - IMSSA, University of Kelaniya"
-            aria-label="View certificate for Champion, ideasprint 2026"
-            class="group text-left p-6 rounded-2xl bg-ink text-white border border-ink hover:bg-studioDeep transition-colors flex flex-col justify-between gap-4 sm:col-span-2 lg:col-span-1">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between gap-2">
-                <span class="font-mono text-xs text-accent">2026</span>
-                <span
-                  class="inline-flex items-center gap-1 font-mono text-xs text-white/75 group-hover:text-white transition-colors">
-                  <span>Certificate</span>
-                  <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_full</span>
-                </span>
-              </div>
-              <h3 class="font-display text-lg font-semibold text-white">Champion, ideasprint 2026</h3>
-              <p class="text-sm text-white/80">IMSSA, University of Kelaniya</p>
-            </div>
-          </button>
-
-          <!-- hackX 11.0 (No image yet - Not clickable) -->
-          <div class="p-6 rounded-2xl bg-surface border border-hairline flex flex-col justify-between gap-4">
-            <div class="space-y-2">
-              <span class="font-mono text-xs text-inkMuted">2026</span>
-              <h3 class="font-display text-base font-semibold text-ink">Finalist, hackX 11.0</h3>
-              <p class="text-sm text-inkMuted">IMSSA, University of Kelaniya</p>
-            </div>
-          </div>
-
-          <!-- SLIoT Challenge 2026 (Clickable Lightbox) -->
-          <button type="button" data-lightbox-src="assets/awards/sliot-finalist.jpg"
-            data-lightbox-alt="Grand Finalist, SLIoT Challenge 2026 certificate - University of Moratuwa, SLT-Mobitel, IESL"
-            aria-label="View certificate for Grand Finalist, SLIoT Challenge 2026"
-            class="group text-left p-6 rounded-2xl bg-surface border border-hairline hover:border-ink transition-colors flex flex-col justify-between gap-4">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between gap-2">
-                <span class="font-mono text-xs text-inkMuted">2026</span>
-                <span
-                  class="inline-flex items-center gap-1 font-mono text-xs text-inkMuted group-hover:text-ink transition-colors">
-                  <span>Certificate</span>
-                  <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_full</span>
-                </span>
-              </div>
-              <h3 class="font-display text-base font-semibold text-ink">Grand Finalist, SLIoT Challenge 2026</h3>
-              <p class="text-sm text-inkMuted">University of Moratuwa, SLT-Mobitel, IESL</p>
-            </div>
-          </button>
-
-          <!-- Startup Spark 2.0 (Clickable Lightbox; Year unconfirmed) -->
-          <!-- TODO: add year -->
-          <button type="button" data-lightbox-src="assets/awards/startup-spark.jpg"
-            data-lightbox-alt="Top 20 Finalist, Startup Spark 2.0 certificate - IESL Student Chapter, University of Moratuwa"
-            aria-label="View certificate for Top 20 Finalist, Startup Spark 2.0"
-            class="group text-left p-6 rounded-2xl bg-surface border border-hairline hover:border-ink transition-colors flex flex-col justify-between gap-4">
-            <div class="space-y-2">
-              <div class="flex items-center justify-end gap-2">
-                <span
-                  class="inline-flex items-center gap-1 font-mono text-xs text-inkMuted group-hover:text-ink transition-colors">
-                  <span>Certificate</span>
-                  <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_full</span>
-                </span>
-              </div>
-              <h3 class="font-display text-base font-semibold text-ink">Top 20 Finalist, Startup Spark 2.0</h3>
-              <p class="text-sm text-inkMuted">IESL Student Chapter, University of Moratuwa</p>
-            </div>
-          </button>
-
-          <!-- TRINOVA Startup Competition (Clickable Lightbox; Year unconfirmed) -->
-          <!-- TODO: add year -->
-          <button type="button" data-lightbox-src="assets/awards/trinova.jpg"
-            data-lightbox-alt="Top 10 Finalist, TRINOVA Startup Competition certificate - CINEC Campus, PRYM Technologies"
-            aria-label="View certificate for Top 10 Finalist, TRINOVA Startup Competition"
-            class="group text-left p-6 rounded-2xl bg-surface border border-hairline hover:border-ink transition-colors flex flex-col justify-between gap-4">
-            <div class="space-y-2">
-              <div class="flex items-center justify-end gap-2">
-                <span
-                  class="inline-flex items-center gap-1 font-mono text-xs text-inkMuted group-hover:text-ink transition-colors">
-                  <span>Certificate</span>
-                  <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_full</span>
-                </span>
-              </div>
-              <h3 class="font-display text-base font-semibold text-ink">Top 10 Finalist, TRINOVA Startup Competition
-              </h3>
-              <p class="text-sm text-inkMuted">CINEC Campus, PRYM Technologies</p>
-            </div>
-          </button>
+        <div id="achievements-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+          <p class="font-mono text-xs text-inkMuted">Loading achievements...</p>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 7. FOOTER / CONTACT SECTION (Ink Background) -->
+  <!-- 9. FOOTER / CONTACT SECTION (Ink Background) -->
+  <!-- Data source: data/profile.json -->
   <footer id="contact" class="bg-ink text-white pb-24">
-    <div class="max-w-6xl mx-auto px-6 sm:px-10 py-20 space-y-10">
-      <div class="space-y-4">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-6">
-          <img src="assets/images/profile.jpg" alt="Bajithan Sivathasan" width="1202" height="1389" loading="lazy"
-            class="w-16 h-16 rounded-full object-cover object-top border border-white/25 flex-shrink-0">
-          <h2 class="font-display text-3xl sm:text-5xl font-medium tracking-tight">Let's work together</h2>
-        </div>
-        <p class="text-sm sm:text-base text-white/80 max-w-xl">
-          Currently looking for internship, collaboration and project opportunities.
-        </p>
-      </div>
-
-      <div class="pt-8 border-t border-white/15 flex flex-wrap items-center justify-between gap-4">
-        <div class="flex flex-wrap gap-3">
-          <a href="mailto:s.bajithan@gmail.com?subject=Internship%20Inquiry"
-            class="px-6 py-3 rounded-full border border-white/30 text-sm font-medium hover:bg-white hover:text-ink transition-colors">
-            s.bajithan@gmail.com
-          </a>
-          <a href="https://linkedin.com/in/bajithan-sivathasan/" target="_blank" rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/30 text-sm font-medium hover:bg-white hover:text-ink transition-colors">
-            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
-            </svg>
-            <span>LinkedIn</span>
-          </a>
-          <a href="https://github.com/Bajithan" target="_blank" rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/30 text-sm font-medium hover:bg-white hover:text-ink transition-colors">
-            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
-            </svg>
-            <span>GitHub</span>
-          </a>
-        </div>
-        <span class="font-mono text-xs text-white/70">2026 &copy; Bajithan Sivathasan</span>
-      </div>
+    <div id="contact-container" class="max-w-6xl mx-auto px-5 sm:px-10 py-20 space-y-10">
+      <p class="font-mono text-xs text-white/70">Loading contact details...</p>
     </div>
   </footer>
 
@@ -670,7 +454,27 @@
     </div>
   </div>
 
-  <script src="js/script.js"></script>
+  <!-- CASE STUDY MODAL -->
+  <div id="case-study-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="case-study-title"
+    class="fixed inset-0 z-[100] hidden items-center justify-center bg-ink/90 backdrop-blur-sm p-4 sm:p-8">
+    <div
+      class="w-full max-w-3xl max-h-[88vh] overflow-y-auto bg-surface text-ink border border-hairline rounded-2xl shadow-2xl">
+      <div
+        class="sticky top-0 z-10 bg-surface/95 backdrop-blur border-b border-hairline px-6 py-4 flex items-start justify-between gap-4">
+        <div class="space-y-1">
+          <div id="case-study-badges" class="flex flex-wrap items-center gap-2"></div>
+          <h3 id="case-study-title" class="font-display text-xl sm:text-2xl font-semibold text-ink"></h3>
+        </div>
+        <button id="case-study-close" type="button" aria-label="Close case study"
+          class="w-9 h-9 rounded-full border border-hairline text-ink hover:bg-ink hover:text-white flex items-center justify-center flex-shrink-0 transition-colors">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="case-study-body" class="p-6 space-y-6"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/script.js"></script>
 </body>
 
 </html>
