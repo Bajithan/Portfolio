@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ideasprint-2026",
+    "title": "Champion, ideasprint 2026",
+    "project": "EldReach",
+    "organizer": "IMSSA, University of Kelaniya",
+    "year": "2026",
+    "featured": true,
+    "image": "assets/awards/ideasprint-2026.jpg"
+  },
+  {
+    "id": "sliot-2026",
+    "title": "Grand Finalist, SLIoT Challenge 2026",
+    "project": "EldReach",
+    "organizer": "University of Moratuwa, SLT-Mobitel, IESL",
+    "year": "2026",
+    "featured": false,
+    "image": "assets/awards/sliot-finalist.jpg"
+  },
+  {
+    "id": "hackx-11",
+    "title": "Finalist, hackX 11.0",
+    "project": "EldReach",
+    "organizer": "IMSSA, University of Kelaniya",
+    "year": "2026",
+    "featured": false,
+    "image": "TODO"
+  },
+  {
+    "id": "startup-spark-2",
+    "title": "Top 20 Finalist, Startup Spark 2.0",
+    "project": "",
+    "organizer": "IESL Student Chapter, University of Moratuwa",
+    "year": "TODO",
+    "featured": false,
+    "image": "assets/awards/startup-spark.jpg"
+  },
+  {
+    "id": "trinova",
+    "title": "Top 10 Finalist, TRINOVA Startup Competition",
+    "project": "",
+    "organizer": "CINEC Campus, PRYM Technologies",
+    "year": "TODO",
+    "featured": false,
+    "image": "assets/awards/trinova.jpg"
+  }
+]

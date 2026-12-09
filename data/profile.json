@@ -1,0 +1,72 @@
+{
+  "name": "Bajithan Sivathasan",
+  "brandMark": "© Code by Bajithan",
+  "copyright": "2026 © Bajithan Sivathasan",
+  "hero": {
+    "headline": "I build AIoT products and take them to market.",
+    "subline": "IT undergraduate at the University of Kelaniya building embedded AIoT systems, full-stack software, and taking products from customer discovery to live deployment.",
+    "availability": "Open to 2027 Internships",
+    "roleBadge": "Engineering · Product & Business",
+    "portrait": "assets/images/profile.jpg",
+    "portraitAlt": "Portrait of Bajithan Sivathasan"
+  },
+  "location": "Jaffna / Colombo, Sri Lanka",
+  "education": "B.IT, University of Kelaniya (Expected 2029)",
+  "languages": "English (professional), Tamil (native)",
+  "email": "s.bajithan@gmail.com",
+  "emailSubject": "Internship Inquiry",
+  "socials": {
+    "github": "https://github.com/Bajithan",
+    "linkedin": "https://linkedin.com/in/bajithan-sivathasan/"
+  },
+  "about": {
+    "headline": "Building working systems end to end — from ESP32 firmware and AIoT sensors to customer discovery, pitching, and live deployment.",
+    "paragraphs": [
+      "I'm an Information Technology undergraduate at the University of Kelaniya (B.IT, expected 2029). I enjoy owning the full lifecycle of a connected product: firmware, wireless links, mobile and web apps, and the business execution required to put it into users' hands.",
+      "I work in Git-based teams with feature branches, pull requests, and code review, while partnering directly with clients and stakeholders through on-site observation, requirements specification, live demos, and operational handover."
+    ]
+  },
+  "cvs": {
+    "technical": {
+      "label": "Download Technical CV",
+      "path": "assets/cv/Bajithan_Sivathasan_CV.pdf",
+      "filename": "Bajithan_Sivathasan_CV.pdf"
+    },
+    "business": {
+      "label": "Download Business CV",
+      "path": "TODO",
+      "filename": "TODO"
+    }
+  },
+  "howIWork": [
+    {
+      "step": "01",
+      "title": "Customer Discovery",
+      "description": "Client interviews, on-site workflow observation, and evaluator feedback to validate real problems before writing code."
+    },
+    {
+      "step": "02",
+      "title": "Requirements Documents",
+      "description": "Structured functional specifications, use cases, and API-first system boundaries aligned with stakeholder needs."
+    },
+    {
+      "step": "03",
+      "title": "Git Workflow",
+      "description": "Collaborative development using feature branches, pull requests, code reviews, and Conventional Commits."
+    },
+    {
+      "step": "04",
+      "title": "Operational Documentation (SOPs)",
+      "description": "Clear standard operating procedures and maintenance guides so deployed systems run reliably without guesswork."
+    },
+    {
+      "step": "05",
+      "title": "User Onboarding",
+      "description": "Hands-on on-site installation, staff and user walkthroughs, and ongoing support after launch."
+    }
+  ],
+  "contact": {
+    "heading": "Let's work together",
+    "tagline": "Currently looking for internship, collaboration and project opportunities across engineering, product, and AIoT."
+  }
+}
