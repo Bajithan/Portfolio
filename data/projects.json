@@ -1,16 +1,16 @@
 [
   {
     "id": "eldreach",
-    "title": "EldReach: Privacy-First AIoT Fall Detection",
+    "title": "EldReach: Privacy-First IoT Fall Detection",
     "status": "TODO",
     "featured": true,
     "tags": ["engineering", "business"],
-    "summary": "Team Triple I (University of Kelaniya) AIoT fall detection combining mmWave radar, ESP32-S3, and mobile alerts.",
+    "summary": "Team Triple I (University of Kelaniya) IoT fall detection product combining mmWave radar, ESP32-S3, and mobile alerts.",
     "problem": "Camera privacy concerns and wearable non-compliance in Sri Lankan homes and elder care facilities.",
     "users": "Elderly residents, families, and elder care facilities in Sri Lanka.",
     "myRole": "TODO",
     "whatIDid": [
-      "Co-built the privacy-first AIoT fall detection system with Team Triple I using mmWave radar, ESP32-S3, and mobile alerts.",
+      "Co-built the privacy-first IoT fall detection product with Team Triple I using mmWave radar, ESP32-S3, and mobile alerts.",
       "Delivered live demos, technical walkthroughs, and business pitches at 5+ national startup and IoT competitions.",
       "Gathered user and evaluator feedback to refine product positioning, usability, and detection accuracy."
     ],

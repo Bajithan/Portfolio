@@ -69,7 +69,7 @@ Open `data/profile.json` and edit `hero.headline`, `hero.subline`, or `hero.avai
 
 ```json
 "hero": {
-  "headline": "I build AIoT products and take them to market.",
+  "headline": "I build products and take them to market.",
   "subline": "Your updated positioning line here.",
   "availability": "Available for Summer 2027 Internships",
   "roleBadge": "Engineering · Product & Business",
