@@ -2,7 +2,7 @@
   {
     "id": "eldreach",
     "title": "EldReach: Privacy-First IoT Fall Detection",
-    "status": "TODO",
+    "status": "Ongoing",
     "featured": true,
     "tags": ["engineering", "business"],
     "summary": "Team Triple I (University of Kelaniya) IoT fall detection product combining mmWave radar, ESP32-S3, and mobile alerts.",
