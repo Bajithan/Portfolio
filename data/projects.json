@@ -1,0 +1,150 @@
+[
+  {
+    "id": "eldreach",
+    "title": "EldReach: Privacy-First IoT Fall Detection",
+    "status": "Ongoing",
+    "featured": true,
+    "tags": ["engineering", "business"],
+    "summary": "Team Triple I (University of Kelaniya) IoT fall detection product combining mmWave radar, ESP32-S3, and mobile alerts.",
+    "problem": "Camera privacy concerns and wearable non-compliance in Sri Lankan homes and elder care facilities.",
+    "users": "Elderly residents, families, and elder care facilities in Sri Lanka.",
+    "myRole": "TODO",
+    "whatIDid": [
+      "Co-built the privacy-first IoT fall detection product with Team Triple I using mmWave radar, ESP32-S3, and mobile alerts.",
+      "Delivered live demos, technical walkthroughs, and business pitches at 5+ national startup and IoT competitions.",
+      "Gathered user and evaluator feedback to refine product positioning, usability, and detection accuracy."
+    ],
+    "outcome": "Champion at ideasprint 2026, Grand Finalist at SLIoT Challenge 2026, and Finalist at hackX 11.0.",
+    "metrics": "TODO",
+    "stack": ["mmWave Radar", "ESP32-S3", "Mobile Alerts"],
+    "links": {
+      "github": "TODO",
+      "demo": "TODO",
+      "video": "TODO"
+    },
+    "image": "TODO"
+  },
+  {
+    "id": "bike-garage",
+    "title": "Bike Garage Management System",
+    "status": "Ongoing",
+    "featured": true,
+    "tags": ["engineering", "business"],
+    "summary": "API-first full-stack operations system for a real motorcycle service garage in Jaffna replacing paper records.",
+    "problem": "Manual paper records at a motorcycle service garage in Jaffna slowed down intake, repair approvals, inventory, invoicing, and live job tracking.",
+    "users": "Motorcycle service garage staff, technicians, and management in Jaffna.",
+    "myRole": "TODO",
+    "whatIDid": [
+      "Conducted client interviews and on-site observation to write a full requirements specification.",
+      "Designed an API-first full-stack architecture with role-based access control covering intake, repair approvals, inventory, invoicing, and live job tracking."
+    ],
+    "outcome": "Ongoing full-stack build grounded directly in on-site client discovery.",
+    "metrics": "TODO",
+    "stack": ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "Docker"],
+    "links": {
+      "github": "TODO",
+      "demo": "TODO",
+      "video": "TODO"
+    },
+    "image": "TODO"
+  },
+  {
+    "id": "rfid-attendance",
+    "title": "RFID Attendance System for Prefect Board",
+    "status": "Completed",
+    "featured": true,
+    "tags": ["engineering", "business"],
+    "summary": "Tamper-resistant RFID attendance system with custom C/C++ firmware deployed live at a school, with full onboarding and SOPs.",
+    "problem": "Replaced a tamper-prone manual attendance process used by a school's Prefect Board.",
+    "users": "School Prefect Board members and school administrators.",
+    "myRole": "TODO",
+    "whatIDid": [
+      "Built custom firmware in C/C++ for tamper-resistant RFID badge attendance logging.",
+      "Managed live on-site installation, user onboarding, operational SOPs, and ongoing maintenance."
+    ],
+    "outcome": "Deployed live at a school and maintained in active operation.",
+    "metrics": "TODO",
+    "stack": ["C/C++", "RFID", "Firmware"],
+    "links": {
+      "github": "TODO",
+      "demo": "TODO",
+      "video": "assets/projects/rfid-attendance.mp4"
+    },
+    "image": "TODO"
+  },
+  {
+    "id": "railway-tracking",
+    "title": "IoT Railway Train Tracking System",
+    "status": "Completed",
+    "featured": true,
+    "tags": ["engineering"],
+    "summary": "GPS-free train tracking from ESP32 LoRa/GSM stations to Firebase and a Flutter driver app with delay-adjusted ETAs.",
+    "problem": "Reliable train tracking and delay-adjusted ETAs without depending on onboard GPS.",
+    "users": "Train drivers and railway operations teams.",
+    "myRole": "Driver flow, BLE pairing, and app-wide design system",
+    "whatIDid": [
+      "Connected ESP32 station telemetry sent over LoRa and GSM to Firebase for delay-adjusted ETAs.",
+      "Built the Flutter driver flow (QR scan, Trip Setup, Trip Status), BLE pairing, and the app-wide design system."
+    ],
+    "outcome": "Delivered a unified 13-screen Flutter interface integrated with ESP32 LoRa/GSM telemetry.",
+    "metrics": [
+      {
+        "label": "App screens designed",
+        "value": "13"
+      }
+    ],
+    "stack": ["ESP32", "LoRa", "GSM", "Firebase", "Flutter", "BLE"],
+    "links": {
+      "github": "https://github.com/shakikumar/Railway-Tracking.git",
+      "demo": "TODO",
+      "video": "TODO"
+    },
+    "image": "TODO"
+  },
+  {
+    "id": "task-management",
+    "title": "Task Management System",
+    "status": "Completed",
+    "featured": false,
+    "tags": ["engineering"],
+    "summary": "Responsive web application to create, organize, and track tasks across mobile and desktop.",
+    "problem": "Needed a lightweight, responsive interface for organizing and tracking tasks on both mobile and desktop screens.",
+    "users": "Individuals and small teams managing daily tasks.",
+    "myRole": "TODO",
+    "whatIDid": [
+      "Built a responsive web app to create, organize, and track tasks across mobile and desktop layouts."
+    ],
+    "outcome": "Published open-source repository with recorded walkthrough.",
+    "metrics": "TODO",
+    "stack": ["JavaScript", "HTML", "CSS"],
+    "links": {
+      "github": "https://github.com/Bajithan/Task-Management-System.git",
+      "demo": "TODO",
+      "video": "assets/projects/task-management-system.mp4"
+    },
+    "image": "TODO"
+  },
+  {
+    "id": "supermarket-system",
+    "title": "Supermarket Inventory & Sales System",
+    "status": "Completed",
+    "featured": false,
+    "tags": ["engineering"],
+    "summary": "Java Swing desktop application featuring a cashier interface, low-stock alerts, secure employee logs, and ticket printing.",
+    "problem": "Needed unified desktop tooling for checkout operations, low-stock visibility, employee accountability, and receipt printing.",
+    "users": "Supermarket cashiers and store staff.",
+    "myRole": "TODO",
+    "whatIDid": [
+      "Built a Java Swing desktop application with a cashier interface, low-stock alerts, secure employee logs, and ticket printing."
+    ],
+    "outcome": "Completed desktop system with recorded demo and interface capture.",
+    "metrics": "TODO",
+    "stack": ["Java Swing"],
+    "links": {
+      "github": "TODO",
+      "demo": "TODO",
+      "video": "assets/projects/supermarket-system.mp4"
+    },
+    "image": "assets/projects/supermarket-system.jpg"
+  }
+]

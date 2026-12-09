@@ -1,0 +1,64 @@
+[
+  {
+    "id": "embedded-iot",
+    "title": "Embedded & IoT",
+    "tag": "engineering",
+    "items": [
+      "C / C++",
+      "ESP32 & ESP32-S3 firmware",
+      "mmWave Radar sensing",
+      "LoRa & GSM telemetry",
+      "RFID systems",
+      "BLE integration"
+    ]
+  },
+  {
+    "id": "mobile-web-backend",
+    "title": "Mobile, Web & Backend",
+    "tag": "engineering",
+    "items": [
+      "Flutter & Dart",
+      "Firebase (Firestore)",
+      "React & TypeScript",
+      "JavaScript / HTML / CSS",
+      "Python & FastAPI",
+      "PostgreSQL, Java & Docker"
+    ]
+  },
+  {
+    "id": "practices-security",
+    "title": "Engineering Practices & Security",
+    "tag": "engineering",
+    "items": [
+      "Git & GitHub workflows",
+      "Feature branches, PRs & code review",
+      "Conventional Commits",
+      "Google Cybersecurity Certificate",
+      "Network & Linux security controls"
+    ]
+  },
+  {
+    "id": "product-discovery-delivery",
+    "title": "Product Discovery & Operations",
+    "tag": "business",
+    "items": [
+      "Customer discovery & client interviews",
+      "On-site workflow observation",
+      "Requirements specifications & use cases",
+      "On-site installation & deployment ownership",
+      "Operational SOPs & user onboarding"
+    ]
+  },
+  {
+    "id": "pitching-leadership",
+    "title": "Pitching & Stakeholder Leadership",
+    "tag": "business",
+    "items": [
+      "Live product demos & technical walkthroughs",
+      "Startup & IoT competition pitching",
+      "User & evaluator feedback synthesis",
+      "Product positioning & usability iteration",
+      "Cross-functional team collaboration"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "eldreach-pitching",
+    "category": "Competitions & Pitching",
+    "title": "5+ National Startup & IoT Competitions (EldReach)",
+    "context": "Team Triple I · University of Kelaniya",
+    "summary": "Delivered live hardware-software demos, technical walkthroughs, and business pitches across national stages including ideasprint 2026 (Champion), SLIoT Challenge 2026 (Grand Finalist), and hackX 11.0 (Finalist).",
+    "highlights": [
+      "Presented privacy-first mmWave radar fall detection to technical and business judges",
+      "Synthesized user and evaluator feedback to sharpen positioning, usability, and detection accuracy"
+    ]
+  },
+  {
+    "id": "garage-discovery",
+    "category": "Customer Discovery",
+    "title": "On-Site Discovery & Requirements Ownership",
+    "context": "Bike Garage Management System · Jaffna",
+    "summary": "Partnered directly with a working motorcycle service garage to replace paper records through structured client interviews, on-site observation, and a complete requirements specification.",
+    "highlights": [
+      "Mapped real intake, repair approval, inventory, invoicing, and live job-tracking workflows",
+      "Defined role-based access control and API-first boundaries before implementation"
+    ]
+  },
+  {
+    "id": "rfid-deployment",
+    "category": "Deployment Ownership",
+    "title": "Live School Installation, Onboarding & SOPs",
+    "context": "RFID Attendance System · Prefect Board",
+    "summary": "Owned end-to-end field rollout of a tamper-resistant RFID attendance system, from custom firmware to live deployment, user onboarding, operational documentation, and ongoing maintenance.",
+    "highlights": [
+      "Authored SOPs and onboarded Prefect Board users for daily operations"
+    ]
+  }
+]
